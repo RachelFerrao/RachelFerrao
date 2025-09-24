@@ -1,0 +1,148 @@
+{
+  "orders": [
+    {
+      "order_id": "ORD-1001",
+      "customer_name": "John Smith",
+      "delivery_address": "123 Main St, Anytown, CA 91234",
+      "order_date": "2025-07-30",
+      "delivery_date": "2025-08-02",
+      "total_amount": 42.85,
+      "payment_method": "Credit Card",
+      "order_status": "Processing"
+    },
+    {
+      "order_id": "ORD-1002",
+      "customer_name": "Emma Johnson",
+      "delivery_address": "456 Oak Ave, Someville, NY 10001",
+      "order_date": "2025-07-29",
+      "delivery_date": "2025-08-01",
+      "total_amount": 28.4,
+      "payment_method": "PayPal",
+      "order_status": "Shipped"
+    },
+    {
+      "order_id": "ORD-1003",
+      "customer_name": "Robert Chen",
+      "delivery_address": "789 Pine Rd, Othercity, TX 75001",
+      "order_date": "2025-07-28",
+      "delivery_date": "2025-07-31",
+      "total_amount": 67.2,
+      "payment_method": "Debit Card",
+      "order_status": "Delivered"
+    },
+       {
+      "order_id": "ORD-1004",
+      "customer_name": "Sarah Williams",
+      "delivery_address": "321 Elm Blvd, Newtown, FL 33101",
+      "order_date": "2025-07-30",
+      "delivery_date": "2025-08-03",
+      "total_amount": 53.75,
+      "payment_method": "Cash on Delivery",
+      "order_status": "Pending"
+    }
+ 
+  ],
+  "items": [
+    {
+      "item_id": "ITM-001",
+      "order_id": "ORD-1001",
+      "product_name": "Organic Milk",
+      "brand": "Green Fields",
+      "quantity": 2,
+      "unit_price": 4.25,
+      "category": "Dairy",
+      "weight": "1 Gallon"
+    },
+    {
+      "item_id": "ITM-003",
+      "order_id": "ORD-1001",
+      "product_name": "Free Range Eggs",
+      "brand": "Farm Pride",
+      "quantity": 1,
+      "unit_price": 5.35,
+      "category": "Dairy",
+      "weight": "Dozen"
+    },
+    {
+      "item_id": "ITM-004",
+      "order_id": "ORD-1002",
+      "product_name": "Bananas",
+      "brand": "Tropical",
+      "quantity": 1.5,
+      "unit_price": 0.65,
+      "category": "Produce",
+      "weight": "per lb"
+    },
+    {
+      "item_id": "ITM-005",
+      "order_id": "ORD-1002",
+      "product_name": "Greek Yogurt",
+      "brand": "Creamy Delight",
+      "quantity": 4,
+      "unit_price": 1.25,
+      "category": "Dairy",
+      "weight": "150g"
+    },
+    {
+      "item_id": "ITM-006",
+      "order_id": "ORD-1003",
+      "product_name": "Ground Beef",
+      "brand": "Prime Choice",
+      "quantity": 3,
+      "unit_price": 8.99,
+      "category": "Meat",
+      "weight": "per lb"
+    },
+    {
+      "item_id": "ITM-007",
+      "order_id": "ORD-1003",
+      "product_name": "Organic Apples",
+      "brand": "Orchard Fresh",
+      "quantity": 2,
+      "unit_price": 2.45,
+      "category": "Produce",
+      "weight": "per lb"
+    },
+    {
+      "item_id": "ITM-008",
+      "order_id": "ORD-1003",
+      "product_name": "Mineral Water",
+      "brand": "Pure Springs",
+      "quantity": 1,
+      "unit_price": 12.99,
+      "category": "Beverages",
+      "weight": "24-pack"
+    },
+    {
+      "item_id": "ITM-009",
+      "order_id": "ORD-1004",
+      "product_name": "Frozen Pizza",
+      "brand": "Quick Bite",
+      "quantity": 2,
+      "unit_price": 6.25,
+      "category": "Frozen Foods",
+      "weight": "12-inch"
+    },
+    {
+      "item_id": "ITM-010",
+      "order_id": "ORD-1004",
+      "product_name": "Coffee Beans",
+      "brand": "Morning Brew",
+      "quantity": 1,
+      "unit_price": 9.99,
+      "category": "Beverages",
+      "weight": "1kg"
+    },
+    {
+      "item_id": "ITM-011",
+      "order_id": "ORD-1004",
+      "product_name": "Toilet Paper",
+      "brand": "Soft & Gentle",
+      "quantity": 1,
+      "unit_price": 15.49,
+      "category": "Household",
+      "weight": "12-pack"
+    }
+ 
+  ]
+}

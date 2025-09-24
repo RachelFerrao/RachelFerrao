@@ -1,0 +1,35 @@
+<mvc:View
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  controllerName="orderitem.controller.OrderDetails">
+  <ObjectPageLayout>
+    <headerTitle>
+      <ObjectPageHeader
+        objectTitle="{order_id}"
+        objectSubtitle="{customer_name}" />
+    </headerTitle>
+    <sections>
+      <ObjectPageSection
+        title="Order Items">
+        <ObjectPageSubSection>
+          <Table items="{path: '/items', filters: [{path: 'order_id', operator: 'EQ', value1: '${orderId}'}]}">
+            <columns>
+              <Column><Text text="Product"/></Column>
+              <Column><Text text="Quantity"/></Column>
+              <Column><Text text="Price"/></Column>
+            </columns>
+            <items>
+              <ColumnListItem>
+                <cells>
+                  <Text text="{product_name}" />
+                  <Text text="{quantity}" />
+                  <Text text="{unit_price}" />
+                </cells>
+              </ColumnListItem>
+            </items>
+          </Table>
+        </ObjectPageSubSection>
+      </ObjectPageSection>
+    </sections>
+  </ObjectPageLayout>
+</mvc:View>

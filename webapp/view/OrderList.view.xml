@@ -1,0 +1,28 @@
+<mvc:View
+  xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  controllerName="orderitem.controller.OrderList">
+  <Page title="Order List">
+    <Table
+      items="{/orders}"
+      mode="SingleSelectMaster"
+      itemPress="onOrderSelect"
+      
+      >
+      <columns>
+        <Column><Text text="Order ID"/></Column>
+        <Column><Text text="Customer"/></Column>
+        <Column><Text text="Total"/></Column>
+      </columns>
+      <items>
+        <ColumnListItem>
+          <cells>
+            <Text text="{order_id}" />
+            <Text text="{customer_name}" />
+            <Text text="{total_amount}" />
+          </cells>
+        </ColumnListItem>
+      </items>
+    </Table>
+  </Page>
+</mvc:View>
